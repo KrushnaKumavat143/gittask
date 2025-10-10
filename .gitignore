@@ -1,1 +1,3 @@
 passed.txt
+images/*
+!images/bye.jpg
